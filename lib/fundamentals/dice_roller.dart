@@ -34,6 +34,7 @@ class _DiceRollerState extends State<DiceRoller> {
       children: [
         RoundedImage<StyledImage>(
           StyledImage('assets/images/dice-$_currentDiceRoll.png'),
+          radius: 10,
         ),
         const SizedBox(height: 20),
         StyledTextButton("Button", onPressed: _rollDice),
